@@ -1,0 +1,6 @@
+node_modules
+site
+.ssr
+test-results
+shots
+out
